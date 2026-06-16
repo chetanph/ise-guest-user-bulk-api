@@ -1,0 +1,10 @@
+certifi==2026.5.20
+charset-normalizer==3.4.7
+ciscoisesdk==2.4.4
+fastjsonschema==2.21.2
+idna==3.18
+python-dotenv==1.2.2
+requests==2.34.2
+requests-toolbelt==1.0.0
+urllib3==2.7.0
+xmltodict==1.0.2
