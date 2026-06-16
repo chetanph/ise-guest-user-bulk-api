@@ -1,0 +1,4 @@
+firstName,lastName,userName,emailAddress,password,guestType,fromDate,toDate
+John,Smith,jsmith,jsmith@guest.com,Pass1234,Contractor (default),06/16/2026 00:00,06/17/2026 23:59
+Jane,Doe,jdoe,jdoe@guest.com,Pass1234,Contractor (default),06/16/2026 00:00,06/17/2026 23:59
+Bob,Jones,bjones,bjones@guest.com,Pass1234,Contractor (default),06/16/2026 00:00,06/17/2026 23:59

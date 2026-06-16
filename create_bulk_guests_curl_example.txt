@@ -1,0 +1,71 @@
+curl --insecure \
+    -u 'SPONSOR:SPONSORPASSWORD' \
+    -X PUT https://ISE.EXAMPLE.COM/ers/config/guestuser/bulk/submit \
+    -H 'Accept: application/vnd.com.cisco.ise.identity.guestuser.2.0+xml' \
+    -H 'Content-Type: application/vnd.com.cisco.ise.identity.guestuser.2.0+xml' \
+    -d '<?xml version="1.0" encoding="UTF-8"?>
+        <ns0:guestUserBulkRequest xmlns:ns0="identity.ers.ise.cisco.com" xmlns:ns6="sxp.ers.ise.cisco.com"
+            xmlns:ns5="trustsec.ers.ise.cisco.com" xmlns:ns8="network.ers.ise.cisco.com"
+            xmlns:ns7="anc.ers.ise.cisco.com" xmlns:ers="ers.ise.cisco.com"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ns4="identity.ers.ise.cisco.com"
+            operationType="create" resourceMediaType="vnd.com.cisco.ise.identity.guestuser.2.0+xml">
+            <ns0:resourcesList>
+                <ns0:guestuser>
+                    <customFields> </customFields>
+                    <guestAccessInfo>
+                        <fromDate>06/16/2026 00:00</fromDate>
+                        <location>San Jose</location>
+                        <toDate>06/17/2026 23:59</toDate>
+                        <validDays>1</validDays>
+                    </guestAccessInfo>
+                    <guestInfo>
+                        <emailAddress>jsmith@guest.com</emailAddress>
+                        <enabled>true</enabled>
+                        <firstName>John</firstName>
+                        <lastName>Smith</lastName>
+                        <password>Pass1234</password>
+                        <userName>jsmith</userName>
+                    </guestInfo>
+                    <guestType>Contractor (default)</guestType>
+                    <portalId>1f789a00-ad9d-4ec0-9a47-ce4909a65db2</portalId>
+                </ns0:guestuser>
+                <ns0:guestuser>
+                    <customFields> </customFields>
+                    <guestAccessInfo>
+                        <fromDate>06/16/2026 00:00</fromDate>
+                        <location>San Jose</location>
+                        <toDate>06/17/2026 23:59</toDate>
+                        <validDays>1</validDays>
+                    </guestAccessInfo>
+                    <guestInfo>
+                        <emailAddress>jdoe@guest.com</emailAddress>
+                        <enabled>true</enabled>
+                        <firstName>Jane</firstName>
+                        <lastName>Doe</lastName>
+                        <password>Pass1234</password>
+                        <userName>jdoe</userName>
+                    </guestInfo>
+                    <guestType>Contractor (default)</guestType>
+                    <portalId>1f789a00-ad9d-4ec0-9a47-ce4909a65db2</portalId>
+                </ns0:guestuser>
+                <ns0:guestuser>
+                    <customFields> </customFields>
+                    <guestAccessInfo>
+                        <fromDate>06/16/2026 00:00</fromDate>
+                        <location>San Jose</location>
+                        <toDate>06/17/2026 23:59</toDate>
+                        <validDays>1</validDays>
+                    </guestAccessInfo>
+                    <guestInfo>
+                        <emailAddress>bjones@guest.com</emailAddress>
+                        <enabled>true</enabled>
+                        <firstName>Bob</firstName>
+                        <lastName>Jones</lastName>
+                        <password>Pass1234</password>
+                        <userName>bjones</userName>
+                    </guestInfo>
+                    <guestType>Contractor (default)</guestType>
+                    <portalId>1f789a00-ad9d-4ec0-9a47-ce4909a65db2</portalId>
+                </ns0:guestuser>
+            </ns0:resourcesList>
+        </ns0:guestUserBulkRequest>'
